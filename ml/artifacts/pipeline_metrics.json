@@ -1,0 +1,84 @@
+{
+  "description": "Full TrustChain pipeline on the held-out test set, no sender metadata, default policy, prior reliabilities.",
+  "model_version": "1.1.0",
+  "model_sha256": "9bc3efa7717fbf8510d011de0c4d456fe888c4f216710bc9a7964dc1252562c1",
+  "overall": {
+    "n": 1355,
+    "model_alone_accuracy": 0.9624,
+    "model_alone_errors": 51,
+    "coverage": 0.7801,
+    "automatic_decisions": 1057,
+    "escalated_to_human": 298,
+    "automated_accuracy": 0.9972,
+    "model_accuracy_on_same_auto_cases": 0.9972,
+    "wrong_automatic_decisions": 3,
+    "false_rejects_legit_blocked": 0,
+    "false_approves_fraud_let_through": 3,
+    "decisions": {
+      "APPROVE": 921,
+      "ESCALATE": 298,
+      "REJECT": 136
+    },
+    "escalation_reasons": {
+      "P1": 158,
+      "P5": 62,
+      "P4": 38,
+      "P2": 40
+    },
+    "model_errors_caught_by_escalation": 48
+  },
+  "real_uci_only": {
+    "n": 1115,
+    "model_alone_accuracy": 0.9901,
+    "model_alone_errors": 11,
+    "coverage": 0.8404,
+    "automatic_decisions": 937,
+    "escalated_to_human": 178,
+    "automated_accuracy": 0.9968,
+    "model_accuracy_on_same_auto_cases": 0.9968,
+    "wrong_automatic_decisions": 3,
+    "false_rejects_legit_blocked": 0,
+    "false_approves_fraud_let_through": 3,
+    "decisions": {
+      "APPROVE": 921,
+      "ESCALATE": 178,
+      "REJECT": 16
+    },
+    "escalation_reasons": {
+      "P1": 118,
+      "P5": 22,
+      "P4": 38
+    },
+    "model_errors_caught_by_escalation": 8
+  },
+  "synthetic_heldout_only": {
+    "n": 240,
+    "model_alone_accuracy": 0.8333,
+    "model_alone_errors": 40,
+    "coverage": 0.5,
+    "automatic_decisions": 120,
+    "escalated_to_human": 120,
+    "automated_accuracy": 1.0,
+    "model_accuracy_on_same_auto_cases": 1.0,
+    "wrong_automatic_decisions": 0,
+    "false_rejects_legit_blocked": 0,
+    "false_approves_fraud_let_through": 0,
+    "decisions": {
+      "REJECT": 120,
+      "ESCALATE": 120
+    },
+    "escalation_reasons": {
+      "P1": 40,
+      "P5": 40,
+      "P2": 40
+    },
+    "model_errors_caught_by_escalation": 40
+  },
+  "latency_ms": {
+    "mean": 1.59,
+    "p50": 1.49,
+    "p95": 2.51,
+    "max": 4.63,
+    "note": "pipeline only (no HTTP/database), single CPU thread"
+  }
+}

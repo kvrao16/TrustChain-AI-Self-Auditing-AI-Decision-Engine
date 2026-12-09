@@ -1,0 +1,14 @@
+# Pinned to the versions the prototype was built and tested with.
+# scikit-learn must match the version used to train ml/artifacts/model.joblib.
+fastapi==0.128.1
+uvicorn==0.40.0
+SQLAlchemy==2.0.41
+pydantic==2.12.5
+scikit-learn==1.8.0
+numpy==2.3.1
+scipy==1.16.0
+pandas==2.3.1
+joblib==1.5.3
+# testing
+pytest==9.2.0
+httpx==0.29.0
